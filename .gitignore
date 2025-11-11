@@ -1,0 +1,109 @@
+# Byte-compiled / optimized / DLL files
+_pycache_/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+*.pyd
+*.dll
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+*.venv/
+
+# Pyenv / Poetry / Pipenv
+.python-version
+.pdm.toml
+.pdm-python
+poetry.lock
+Pipfile
+Pipfile.lock
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+nosetests.xml
+test-results/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Data and artifacts (keep large/local data out of Git)
+data/
+datasets/
+outputs/
+reports/
+artifacts/
+models/
+checkpoints/
+
+# Common data filetypes
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.xlsx
+*.xls
+*.db
+*.sqlite
+*.sqlite3
+*.h5
+*.hdf5
+*.npz
+*.npy
+*.pkl
+*.joblib
+*.sav
+*.model
+*.pt
+*.pth
+
+# Environment variables / secrets
+.env
+.env.*
+*.env
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.code-workspace
+
+# OS-specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Cache
+.cache/
+_pypackages_/
